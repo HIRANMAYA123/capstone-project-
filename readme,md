@@ -1,0 +1,9 @@
+GlobeTravel is a modern and responsive travel agency website designed to showcase popular tour packages and gather inquiries from potential travelers. This project is built using pure HTML and CSS, demonstrating fundamental web development concepts.
+A captivating introduction with a large background image and a compelling headline.
+Displays various tour packages with images, destinations, and pricing.
+Highlights positive feedback from previous clients.
+Allows users to send inquiries directly from the website.
+Adapts to different screen sizes for optimal viewing on desktop and mobile devices.
+Ensures easy navigation access across the page.
+structure
+This project consists of a single `index.html` file containing both the HTML structure and the embedded CSS styling.
